@@ -1,0 +1,8 @@
+Atomic species:
+energy ladder(cm-1) | degeneracy | orbital angular momentum | electron angular momentum | Parity(+1 for even, -1 for odd)
+
+Molecular species:
+N2
+1 energy ladder(cm-1) |2 degeneracy |3 projection of the orbital angular momentum |4 total electronic spin angular momentum |5 dissociation energy (cm-1) |6 equilibrium distance (A) "6|7" number of vibrational levels "7|8" Y00 Y10 Y12 Y30 Y40 Y50 Y60 Y70 "15|16" Y01 Y11 Y21 Y31 Y41 "20| inversion parity ( +1 for even'g', -1 for odd'u') | reflection parity ( +1 for '+', -1 for '-', 0 for not applicabable)"
+N2p:
+1 energy ladder(cm-1) |2 degeneracy |3 projection of the orbital angular momentum |4 total electronic spin angular momentum |5 dissociation energy (cm-1) |6 equilibrium distance (A) "6|7" number of vibrational levels "7|8" Y00 Y10 Y12 Y30 Y40 Y50 Y60 Y70 "15|16" Y01 Y11 Y21 Y31 Y41 "20| inversion parity ( +1 for even'g', -1 for odd'u') | reflection parity ( +1 for '+', -1 for '-', 0 for not applicabable)"
