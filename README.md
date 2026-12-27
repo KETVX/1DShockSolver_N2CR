@@ -14,7 +14,7 @@ Edit and save N2_5sp_CRM_1D.m before running it.
 - Under "Freestream for Rankine Hugoniot relations", edit the active
   assignment in the mode == 2 branch. Set Uinf (upstream speed, m/s),
   Tinf (upstream temperature, K), and Pinf (upstream pressure, Pa).
-  The supplied case uses Uinf = 6792, Tinf = 293, and Pinf = 200.
+  The supplied case uses Uinf = 6880, Tinf = 293, and Pinf = 200.
   The script assumes pure N2 upstream and calculates the initial
   post-shock state from these inputs.
 
