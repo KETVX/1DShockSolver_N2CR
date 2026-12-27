@@ -32,7 +32,7 @@ function SpectrumData=Load_SpectrumData(filename)
     list(3)=list(2)+size(elc_lad_N,1);
     
     % N2+ electronic levels
-    elc_lad_N2p = importdata([filename '/N2+_elc_ladders_Annaloro.dat']);
+    elc_lad_N2p = importdata([filename '/N2+_elc_ladders.dat']);
     elc_lad_N2p(:,1)=elc_lad_N2p(:,1).*eVtoJ.*NA; % convert eV to J/mol
     elc_lad_N2p(:,5)=elc_lad_N2p(:,5).*eVtoJ.*NA; % convert eV to J/mol
     elc_lad_N2p(:,9:size(elc_lad_N2p,2)-2)=elc_lad_N2p(:,9:size(elc_lad_N2p,2)-2).*eVtocmn; % convert eV to cm-1

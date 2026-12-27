@@ -10,7 +10,7 @@ RSp=Runi./molwSp;
 n=500;
 mode=2;
 x_output=0.16; % downstream distance exported to the MOC inlet snapshot, m
-moc_inlet_filename=fullfile('Data','MOC_inlet_x0p16m_6792.mat');          
+moc_inlet_filename=fullfile('Data','MOC_inlet_x0p16m_6880.mat');          
 
 %------ freestream condition ------------%
 if mode==1   
@@ -75,11 +75,11 @@ elseif mode==2
 %     Uinf = 10.34e3; Tinf = 298; Pinf = 0.2*133.322; % EAST T62s29 2019 Cruden  
 %     Uinf = 7.15e3; Tinf = 298;   Pinf = 0.2*133.322;% EAST T62s37 2022 Augustin 
 
-%     Uinf = 6.88e3; Tinf = 293; Pinf = 200; 
+    Uinf = 6.88e3; Tinf = 293; Pinf = 200; 
 %     Uinf = 6.95e3; Tinf = 293; Pinf = 200;  %Y4
 %     Uinf = 6.947e3; Tinf = 293; Pinf = 200; %Y410
 %     Uinf = 6.899e3; Tinf = 293; Pinf = 200; %X20
-    Uinf = 6.792e3; Tinf = 293; Pinf = 200; %X40
+%     Uinf = 6.793e3; Tinf = 293; Pinf = 200; %X40
 
 
 
@@ -198,7 +198,7 @@ for i=currentIndex+1:blockEnd
     Gas.Mof_e(i)       = Gas.Mol_e(i)./Mol_total;
     Gas=Update_gas(Gas,SpecData,i);
 
-%     if (mod(i,1)==0)
+    if (mod(i,5)==0)
         format=['Position: %d, \n' ...
                 'k=%d, X=%10.4e, T=%10.4e\n' ...
                 'Ttr=%10.4f, \n' ...
@@ -209,7 +209,7 @@ for i=currentIndex+1:blockEnd
                 'Molf_N2=%10.4e, Molf_N=%6.4e, Molf_N2+=%6.4e, Molf_N+=%6.4e, Molf_e=%6.4e\n' ];
         fprintf('--------------------------------------\n');
         fprintf(format,i,k,xlist(i),t_total,Gas.Ttr(i),Gas.Te(i),Gas.Tv_avg(i),Gas.P(i),Gas.U(i),Gas.MolfSp(i,:));
-
+    end
 
     yCurrent=[Gas.Mol_N2vib(i,:),Gas.Mol_N2elc(i,:), ...
         Gas.Mol_Nelc(i,:),Gas.Mol_N2pelc(i,:),Gas.Mol_Npelc(i,:), ...
